@@ -15,7 +15,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-external-links` prints only the plugin name.
 - `composer install && composer stan` reports no errors.
 - `php tests/harness/links.php <path-to-a-wordpress>` prints ALL PASS (26 checks). It needs a real WordPress for `WP_HTML_Tag_Processor`.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
