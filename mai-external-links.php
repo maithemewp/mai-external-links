@@ -6,6 +6,7 @@
  * Description:     Finds external links in post content and comments and adds `target="_blank"` and `rel="noopener noreferrer"` so they safely open in a new tab.
  * Version:         1.1.2
  * Requires PHP:    8.2
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
