@@ -21,6 +21,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai External Links'
+	)
+) {
+	return;
+}
+
 // The updater needs the main plugin file's path, and __FILE__ inside src/ is
 // the wrong file.
 define( 'MAI_EXTERNAL_LINKS_FILE', __FILE__ );
