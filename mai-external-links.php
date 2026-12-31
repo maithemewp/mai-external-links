@@ -4,8 +4,9 @@
  * Plugin Name:     Mai External Links
  * Plugin URI:      https://bizbudding.com/
  * Description:     Finds external links in post content and comments and adds `target="_blank"` and `rel="noopener noreferrer"` so they safely open in a new tab.
- * Version:         1.1.2
+ * Version:         1.1.3
  * Requires PHP:    8.2
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -18,6 +19,16 @@ namespace Mai\ExternalLinks;
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
+}
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai External Links'
+	)
+) {
+	return;
 }
 
 // The updater needs the main plugin file's path, and __FILE__ inside src/ is
